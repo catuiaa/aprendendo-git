@@ -4,7 +4,7 @@ Projeto desenvolvido nas aulas de controle de versão com Git.
 
 ## Descrição
 
-Página criada para apresentar informações e projetos desenvolvidos durante o curso Técnico em Desenvolvimento de Sistemas.
+Portfólio desenvolvido durante o curso de Técnico em Desenvolvimento de Sistemas, apresentando formação e projetos
 
 ## Tecnologias e ferramentas
 
